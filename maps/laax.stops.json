@@ -1,0 +1,19 @@
+[
+{"id": "laax-village", "group": "In Laax", "name": "Laax village", "note": "The old village, Laax Dorf", "lat": 46.80452, "lon": 9.25787, "home": true, "src": "https://www.geonames.org/2660083/laax.html"},
+{"id": "lag-grond", "group": "In Laax", "name": "Lag Grond", "note": "The village lake", "lat": 46.80784, "lon": 9.25708, "home": true, "src": "https://www.geonames.org/11396624/lag-grond.html"},
+{"id": "laax-lifts", "group": "In Laax", "name": "Laax lifts", "note": "Murschetg base station; position is the bus stop", "lat": 46.81989, "lon": 9.26511, "home": true, "src": "https://www.geonames.org/10397355/laax-gr-bergbahnen.html"},
+{"id": "grandis", "group": "In Laax", "name": "Grandis Ustria da vin", "note": "Wine bar and open-fire cooking", "addr": "Via Murschetg 15, 7032 Laax, Switzerland", "home": true, "src": "https://www.outdooractive.com/en/highlight/flims-laax/grandis-ustria-da-vin/9782544/"},
+{"id": "snani", "group": "In Laax", "name": "s’nani", "note": "Grandmothers’ recipes, regional ingredients", "addr": "Via Uletsch 1, 7031 Laax, Switzerland", "home": true, "src": "https://www.outdooractive.com/en/highlight/flims-laax/restaurant-s-nani/62690470/"},
+{"id": "crap-sogn-gion", "group": "On the mountain", "name": "Crap Sogn Gion", "note": "Top of the cable car, 2,228 m", "lat": 46.8351, "lon": 9.21568, "home": true, "src": "https://www.geonames.org/6696919/crap-sogn-gion.html"},
+{"id": "tegia-larnags", "group": "On the mountain", "name": "Tegia Larnags", "note": "Hut a few steps from the Laax base", "addr": "Via Larnags 8a, 7032 Laax, Switzerland", "home": true, "src": "https://www.larnags.ch/"},
+{"id": "capalari", "group": "On the mountain", "name": "Capalari", "note": "At Crap Sogn Gion; reach it by cable car", "addr": "Crap Sogn Gion, 7153 Falera, Switzerland", "src": "https://www.outdooractive.com/en/highlight/flims-laax/restaurant-capalari/803808588/"},
+{"id": "berghaus-foppa", "group": "On the mountain", "name": "Berghaus Foppa", "note": "At the Foppa station above Flims", "addr": "Berghaus Foppa, 7017 Flims, Switzerland", "src": "https://berghausfoppa.ch/en/"},
+{"id": "falera", "group": "Villages nearby", "name": "Falera", "note": "Park at the entrance; the standing stones are south of the village", "lat": 46.80131, "lon": 9.23086, "home": true, "src": "https://www.geonames.org/2660828/falera.html"},
+{"id": "casa-seeli", "group": "Villages nearby", "name": "Casa Seeli", "note": "Village restaurant, Falera", "addr": "Via Dual 3, 7153 Falera, Switzerland", "src": "https://casaseeli.swiss/"},
+{"id": "flims", "group": "Villages nearby", "name": "Flims", "note": "Flims Dorf", "lat": 46.83705, "lon": 9.28458, "home": true, "src": "https://www.geonames.org/2660757/flims.html"},
+{"id": "caumasee", "group": "Villages nearby", "name": "Caumasee", "note": "Forest lake, Lag la Cauma in Romansh", "lat": 46.82019, "lon": 9.29549, "home": true, "src": "https://www.geonames.org/11396684/lag-la-cauma.html"},
+{"id": "versam-station", "group": "Day trips", "name": "Versam-Safien station", "note": "Rail stop in the Rhine Gorge", "lat": 46.80713, "lon": 9.31014, "src": "https://www.geonames.org/10398501/versam-safien-bahnhof.html"},
+{"id": "ilanz-museum", "group": "Day trips", "name": "Ilanz", "note": "Museum Regiunal Surselva, Städtlistrasse 10", "lat": 46.7737, "lon": 9.2036, "src": "https://scienceguide.ch/en/uuid/i/fea96a4c-fb35-5460-a0c0-4e15277ce72b-Museum_Regiunal_Surselva"},
+{"id": "disentis", "group": "Day trips", "name": "Disentis Abbey", "note": "Abbey church and museum, Via Claustra 1", "lat": 46.70687, "lon": 8.85568, "src": "https://www.geonames.org/11608484/kloster-disentis.html"},
+{"id": "chur-museum", "group": "Day trips", "name": "Rätisches Museum", "note": "Cantonal history museum, Chur old town", "addr": "Hofstrasse 1, 7000 Chur, Switzerland", "src": "https://raetischesmuseum.gr.ch/de/besuch/informationen/Seiten/informationen.aspx"}
+]
