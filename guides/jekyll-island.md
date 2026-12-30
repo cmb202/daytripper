@@ -5,9 +5,9 @@ History, itinerary options, food and local culture
 
 Mix and match. All of these need a car except the Jekyll day.
 
-### Driving up from Jacksonville airport
+### Driving in from the south
 
-Just over an hour direct, or about four hours with these stops.
+From the Jacksonville area, just over an hour direct, or about four hours with these stops.
 
 **St. Marys** Breakfast on the [waterfront](map:st-marys), then the free Cumberland Island museum.[^1]
 
@@ -23,15 +23,15 @@ Just over an hour direct, or about four hours with these stops.
 
 **Late** [Wanderer Memory Trail](map:wanderer-trail) and [St. Andrews Beach](map:st-andrews-beach), at the south end. Miles of flat paths make biking easy.
 
-### New Year’s Day: choose one
+### Day trips: choose one
 
-**Cumberland Island** Mansion ruins, wild horses and 17 miles of empty beach. The ferry leaves [St. Marys](map:st-marys), about an hour south. The posted winter schedule has 9:00 and 11:45 departures and a last return at 4:45, with no Tuesday or Wednesday boats.[^3] **Confirm it runs on the holiday, and reserve** at [cumberlandislandferry.com](https://www.cumberlandislandferry.com/).
+**Cumberland Island** Mansion ruins, wild horses and 17 miles of empty beach. The ferry leaves [St. Marys](map:st-marys), about an hour south. The posted winter schedule has 9:00 and 11:45 departures and a last return at 4:45, with no Tuesday or Wednesday boats.[^3] **Confirm the schedule, and reserve** at [cumberlandislandferry.com](https://www.cumberlandislandferry.com/).
 
-**Rice coast** Guided New Year’s hike at [Hofwyl-Broadfield](map:hofwyl-broadfield), Brunswick, 10 to noon.[^4]
+**Rice coast** The [Hofwyl-Broadfield](map:hofwyl-broadfield) plantation site, Brunswick. A guided hike is listed for New Year’s Day, 10 to noon.[^4]
 
-**Colonial frontier** History walk at [Fort King George](map:fort-king-george), Darien, 9:30 to 10:30.[^5]
+**Colonial frontier** [Fort King George](map:fort-king-george), Darien. A history walk is listed for New Year’s Day, 9:30 to 10:30.[^5]
 
-**Stay on Jekyll** **Island Treasures** begins: find a hidden globe and trade it for a handmade glass float.[^6]
+**Stay on Jekyll** **Island Treasures**, each January and February: find a hidden globe and trade it for a handmade glass float.[^6]
 
 > **For a longer trip: Sapelo Island.** A [ferry](map:sapelo-ferry) and guided tour that includes the Gullah Geechee community of Hog Hammock. Public tours run Wednesday and Saturday mornings, by reservation: 912-437-3224.[^7]
 
@@ -41,7 +41,7 @@ Just over an hour direct, or about four hours with these stops.
 [^4]: [Explore Georgia, Broadfield hike](https://exploregeorgia.org/brunswick/events/history-heritage/broadfield-trail-first-day-hike)
 [^5]: [Explore Georgia, Fort King George](https://exploregeorgia.org/darien/events/history-heritage/who-was-the-first-day-hike)
 [^6]: [Golden Isles visitors bureau](https://www.goldenisles.com/blog/post/festivals-and-events-this-year/)
-[^7]: [Sapelo Island Reserve](https://sapelonerr.org/?p=4138). Details checked late December 2026.
+[^7]: [Sapelo Island Reserve](https://sapelonerr.org/?p=4138). Details checked 2026.
 
 ## Food
 
