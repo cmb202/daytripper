@@ -146,10 +146,12 @@ async function route(){
 }
 
 /* ---- Map: Natural Earth underneath (works offline), OpenStreetMap streets on top when online ---- */
-const apple=s=>'https://maps.apple.com/?daddr='+encodeURIComponent(s.addr||`${s.lat},${s.lon}`);
+// Android has no Apple Maps app, so it gets Google's documented directions link, which opens Google Maps or the browser.
+const droid=/Android/i.test(navigator.userAgent);
+const dirs=s=>(droid?'https://www.google.com/maps/dir/?api=1&destination=':'https://maps.apple.com/?daddr=')+encodeURIComponent(s.addr||`${s.lat},${s.lon}`);
 function drawMap(g,want){
   $('view').innerHTML=`<div id="map"></div><div class="bar"><button class="pill" id="fit">Show all stops</button><button class="pill" id="me">Where am I?</button><span id="mst" role="status"></span></div>`+
-    [...new Set(g.stops.map(s=>s.group||''))].map(k=>`<h3 class="grp">${esc(k)}</h3>`+g.stops.filter(s=>(s.group||'')===k).map(s=>{const txt=`<b>${esc(s.name)}</b><span>${esc(s.note)}</span>`;return `<div class="stop" id="p-${esc(s.id)}">${s.lat?`<button data-pick="${esc(s.id)}">${txt}</button>`:`<div>${txt}</div>`}<a class="pill" href="${esc(apple(s))}" target="_blank" rel="noopener" aria-label="Directions to ${esc(s.name)}">Directions</a></div>`}).join('')).join('');
+    [...new Set(g.stops.map(s=>s.group||''))].map(k=>`<h3 class="grp">${esc(k)}</h3>`+g.stops.filter(s=>(s.group||'')===k).map(s=>{const txt=`<b>${esc(s.name)}</b><span>${esc(s.note)}</span>`;return `<div class="stop" id="p-${esc(s.id)}">${s.lat?`<button data-pick="${esc(s.id)}">${txt}</button>`:`<div>${txt}</div>`}<a class="pill" href="${esc(dirs(s))}" target="_blank" rel="noopener" aria-label="Directions to ${esc(s.name)}">Directions</a></div>`}).join('')).join('');
   const pins=g.stops.filter(s=>s.lat);
   map=L.map('map',{maxZoom:19,minZoom:6});map.attributionControl.setPrefix(false);
   if(g.base){
@@ -163,7 +165,7 @@ function drawMap(g,want){
   marks={};
   for(const s of pins)marks[s.id]=L.circleMarker([s.lat,s.lon],{radius:8,color:'#fff',weight:2,fillColor:'#a24b2a',fillOpacity:1}).addTo(map)
     .bindTooltip(esc(s.name),{permanent:true,direction:'right',offset:[8,0],className:'tag'})
-    .bindPopup(`<b>${esc(s.name)}</b><br>${esc(s.note)}<br><a href="${esc(apple(s))}" target="_blank" rel="noopener">Directions in Apple Maps</a>`);
+    .bindPopup(`<b>${esc(s.name)}</b><br>${esc(s.note)}<br><a href="${esc(dirs(s))}" target="_blank" rel="noopener">Directions in ${droid?'Google':'Apple'} Maps</a>`);
   // hide a name that would cover one already shown
   const tidy=()=>{const seen=[];for(const s of pins){const el=marks[s.id].getTooltip()?.getElement();if(!el)continue;el.style.visibility='';const r=el.getBoundingClientRect();const hit=seen.some(q=>r.left<q.right&&r.right>q.left&&r.top<q.bottom&&r.bottom>q.top);el.style.visibility=hit?'hidden':'';if(!hit)seen.push(r)}};
   map.on('zoomend moveend',tidy);
